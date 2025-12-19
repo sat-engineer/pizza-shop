@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Toshi's Pizzeria — Bitcoin Pizza Day</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <!-- Simple pizza + Bitcoin SVG -->
+      <svg viewBox="0 0 200 200" class="logo-svg" aria-hidden="true">
+        <defs>
+          <radialGradient id="g1" cx="30%" cy="30%">
+            <stop offset="0%" stop-color="#fff7e6"/>
+            <stop offset="100%" stop-color="#ffd27f"/>
+          </radialGradient>
+        </defs>
+        <circle cx="100" cy="100" r="90" fill="url(#g1)" stroke="#ffb347" stroke-width="6"/>
+        <text x="100" y="110" font-size="60" text-anchor="middle" font-family="Poppins, sans-serif" fill="#b36b00">₿</text>
+        <g fill="#ff6b6b">
+          <circle cx="70" cy="70" r="8"/>
+          <circle cx="130" cy="80" r="8"/>
+          <circle cx="100" cy="130" r="8"/>
+        </g>
+      </svg>
+      <div class="brand">Toshi's Pizzeria</div>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-left">
+      <h1>Pizza for Satoshis — Happy Bitcoin Pizza Day!</h1>
+      <p class="lead">Every May 22nd we remember the first real-world Bitcoin purchase: two pizzas. Celebrate with a slice (or an emoji) at Toshi's.</p>
+      <div class="actions">
+        <button id="orderBtn" class="btn primary">Order a Slice</button>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Bitcoin_Pizza" target="_blank" rel="noopener">Learn about Pizza Day</a>
+      </div>
+      <p class="small">Tip: Try clicking the Bitcoin in the logo for a surprise.</p>
+    </div>
+
+    <div class="hero-right" aria-hidden="true">
+      <div class="pizza-plate">
+        <div class="pizza">
+          <div class="slice slice-1"></div>
+          <div class="slice slice-2"></div>
+          <div class="slice slice-3"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Toshi's Pizzeria — Satoshi Approved 🍕 ₿</p>
+  </footer>
+
+  <div id="confetti-root" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
